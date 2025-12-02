@@ -1,0 +1,101 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* Font lebih ceria */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Latar belakang Kuning khas Minion */
+    background-color: #FEE13A; 
+    text-align: center;
+    padding: 20px;
+    /* Efek mata Minion di latar belakang (opsional, tapi keren) */
+    background-image: radial-gradient(#FEE13A 40%, #007bff 100%);
+}
+
+#container {
+    background: white;
+    padding: 40px;
+    border-radius: 25px; /* Lebih membulat */
+    /* Garis tepi Biru (seperti baju Minion) */
+    border: 5px solid #007bff; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    max-width: 650px;
+    width: 100%;
+}
+
+.sesi h2 {
+    color: #007bff; /* Teks utama biru */
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 0 #FFF;
+}
+
+#sesi3 h1 {
+    color: #F44336; /* Merah untuk cinta */
+    font-size: 3em;
+    animation: pulse 1.5s infinite; /* Animasi berkedip */
+}
+
+/* Kunci Styling Tombol */
+.btn-pilihan {
+    padding: 12px 35px;
+    margin: 15px 10px;
+    border: none;
+    border-radius: 20px; /* Bentuk kapsul */
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: bold;
+    position: relative; 
+    box-shadow: 0 4px #4CAF50; /* Efek 3D */
+}
+
+/* Tombol Boleh Dipilih (Engga / Iya) */
+.ya {
+    background-color: #4CAF50; /* Hijau - Aman */
+    color: white;
+    box-shadow: 0 4px #388E3C; 
+}
+
+.ya:hover {
+    background-color: #388E3C;
+    transform: translateY(-2px);
+    box-shadow: 0 6px #388E3C;
+}
+
+/* Tombol Berpindah (Iya / Engga) */
+.tidak {
+    background-color: #F44336; /* Merah - Tidak Boleh */
+    color: white;
+    position: absolute; 
+    z-index: 10;
+    box-shadow: 0 4px #D32F2F;
+}
+
+.btn-lanjut {
+    /* Tombol Final (Biru Tua) */
+    display: inline-block;
+    padding: 15px 40px;
+    margin-top: 30px;
+    background-color: #004d99; /* Biru lebih gelap */
+    color: #FEE13A; /* Teks Kuning */
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.3em;
+    font-weight: 900;
+    transition: background-color 0.3s;
+    box-shadow: 0 5px #003366;
+}
+
+.btn-lanjut:hover {
+    background-color: #003366;
+    transform: translateY(2px);
+    box-shadow: none;
+}
+
+/* Animasi untuk Terima Kasih */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}

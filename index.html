@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Mba Hima (Banana!)</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <div id="container">
+        <div id="sesi1" class="sesi">
+            <h2>Mba Hima sibuk ga...?</h2>
+            <button id="btnTidakS1" class="btn-pilihan ya" onclick="lanjutSesi2()">Engga (Waktunya Banana! 🍌)</button>
+            <button id="btnYaS1" class="btn-pilihan tidak" onmouseover="pindahTombol('btnYaS1', 1)" onclick="return false;">Iya (Puu-po-ye! 😵)</button>
+        </div>
+
+        <div id="sesi2" class="sesi" style="display:none;">
+            <h2>Asiiik! cari maem yuk mba aku ng ruma sendiri we hehehehe 😉</h2>
+            <button id="btnYaS2" class="btn-pilihan ya" onclick="lanjutSesi3()">Iya (Gelatooo! 🥳)</button>
+            <button id="btnTidakS2" class="btn-pilihan tidak" onmouseover="pindahTombol('btnTidakS2', 2)" onclick="return false;">Engga (Baa-baa-baa... 😭)</button>
+        </div>
+
+        <div id="sesi3" class="sesi" style="display:none;">
+            <h1>TERIMA KASIH! ❤️</h1>
+            <p>Konfirmasi Mba Hima sudah diterima. Silakan klik tombol di bawah untuk kirim balasan ke orang paling ganteng! wkwkwkwk</p>
+            <a id="seatalkLink" class="btn-lanjut" target="_blank">
+                Kirim!
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
